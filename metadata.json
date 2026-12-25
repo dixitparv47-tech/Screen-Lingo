@@ -1,0 +1,6 @@
+{
+  "name": "ScreenLingo",
+  "description": "Floating screen translator using MediaProjection, ML Kit OCR, and conversational Hindi–English AI translation over any app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

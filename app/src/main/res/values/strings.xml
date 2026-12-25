@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ScreenLingo</string>
+    <string name="app_tagline">Floating Screen Translator</string>
+    <string name="notification_channel_name">ScreenLingo Floating Translator</string>
+    <string name="notification_channel_desc">Shows controls for the floating translator bubble and screen capture session.</string>
+    <string name="notification_title_active">ScreenLingo is ready over apps</string>
+    <string name="notification_text_active">Tap the floating button anytime to translate screen text.</string>
+    <string name="notification_text_reels">Reels auto-caption scan is active (screen text only).</string>
+    <string name="notification_action_show">Show</string>
+    <string name="notification_action_hide">Hide</string>
+    <string name="notification_action_reels_on">Pause Reels</string>
+    <string name="notification_action_reels_off">Reels Scan</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="cd_floating_bubble">Translate screen</string>
+    <string name="cd_close_overlay">Close translation popup</string>
+    <string name="cd_copy_translation">Copy translation</string>
+    <string name="cd_swap_languages">Swap languages</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_delete">Delete translation</string>
+    <string name="cd_paste">Paste from clipboard</string>
+    <string name="cd_clear">Clear text</string>
+    <string name="privacy_no_screenshots">Screenshots are processed in memory only and never saved to storage.</string>
+    <string name="reels_audio_disclaimer">Translates visible screen captions and subtitles only — no live audio capture.</string>
+    <string name="chat_reply_disclaimer">Never auto-sends messages. Copy your English reply and paste it into your chat app.</string>
+</resources>
